@@ -1,0 +1,1 @@
+# Mean-of-Array-after-Removing-Some-Elements
